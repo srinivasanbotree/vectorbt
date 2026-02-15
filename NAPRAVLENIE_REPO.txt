@@ -1,0 +1,3 @@
+Repository: vectorbt
+Imported to srinivasanbotree.
+Original: https://github.com/polakowo/vectorbt.git
